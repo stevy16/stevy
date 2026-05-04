@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-pink-primary: #ec4899; /* pink-500 */
+  --color-black-primary: #000000;
+  --color-slate-card: #0f172a; /* slate-900 */
+  --color-slate-border: #1e293b; /* slate-800 */
+  --color-slate-text: #94a3b8; /* slate-400 */
+}
+
+@layer base {
+  body {
+    @apply bg-black-primary text-white font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
+}
+
+.text-pink {
+  @apply text-pink-primary;
+}
+
+.bg-pink {
+  @apply bg-pink-primary;
+}
+
+.border-pink {
+  @apply border-pink-primary;
+}
+
+.border-slate {
+  @apply border-slate-border;
+}
+
+.shadow-pink-glow {
+  @apply shadow-lg shadow-pink-500/20;
+}
+
